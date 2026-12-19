@@ -149,6 +149,10 @@ Environment="all_proxy=$PROXY_URL"
 Environment="NO_PROXY=$NO_PROXY_LIST"
 Environment="no_proxy=$NO_PROXY_LIST"
 Environment="TASK_GATEWAY_EXTRA_PATH=$EXTRA_PATH"
+Environment="VISUAL=code --wait"
+Environment="EDITOR=code --wait"
+Environment="PI_EDIT_VARIANT=hashline"
+Environment="JAVA_HOME=/usr/lib/jvm/java-21-openjdk-amd64"
 EOF
 	chmod 600 "$dropin_file"
 	systemctl --user daemon-reload
